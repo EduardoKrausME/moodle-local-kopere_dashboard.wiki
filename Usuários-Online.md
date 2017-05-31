@@ -1,5 +1,3 @@
-# Usuários Online
-
 ## Live View
 
 Live View é um recurso do Kopere Dashboard que mostra os usuários on-line em tempo real, que página estão acessando, se o foco esta na página ou não, tamanho do Monitor, qual navegador esta usando e se esta acessando de um smartfone e qual modelo do mesmo. 
