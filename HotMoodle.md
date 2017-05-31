@@ -6,7 +6,7 @@ No topo da página, localize o Icone de configuração ![Setting Icon](https://g
 
 ### URL de Callback:
 
-A URL de Callback é a URL que você deve adicionar na página [www.hotmart.com/pages/user/advancedSettings.html](https://www.hotmart.com/pages/user/advancedSettings.html)
+A URL de Callback é a URL que você deve adicionar na página [app-vlc.hotmart.com/tools/notifications](https://app-vlc.hotmart.com/tools/notifications)
 
 ### Token do Hotmart:
 
