@@ -6,12 +6,16 @@ No topo da página, localize o Icone de configuração ![Setting Icon](https://g
 
 ### URL de Callback:
 
-A URL de Callback é a URL que você deve adicionar na página [app-vlc.hotmart.com/tools/notifications](https://app-vlc.hotmart.com/tools/notifications)
+A URL de Callback é a URL que você deve adicionar na página [app-vlc.hotmart.com/tools/notifications](https://app-vlc.hotmart.com/tools/notifications). Copie a URL no Moodle e cole no Hotmart.
+
+![Hotmart](https://github.com/eduardokraus/moodle-local-kopere_dashboard/blob/master/prints/hotmoodle/Captura_02.png)
 
 ### Token do Hotmart:
 
-Este é o Token único gerado pelo Hotmart, que seria um identificador que os dados vieram mesmo do Hotmart e não de um ataque externo.
+Este é o Token único gerado pelo Hotmart é um identificador para o Kopere saber que os dados estão realmente vindo do Hotmart e não de um ataque externo. Este Token deve ser copiado do Hotmart e adicionado no Moodle. 
+
+![Hotmart](https://github.com/eduardokraus/moodle-local-kopere_dashboard/blob/master/prints/hotmoodle/Captura_03.png)
 
 ### Ação de vencimento da Inscrição:
 
-Neste.
+Neste campo é apenas informado o padrão que o Moodle usar quando o período da matricula expirar.
