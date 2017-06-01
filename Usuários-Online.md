@@ -6,7 +6,7 @@ Tudo isso em tempo real.
 
 [Este recurso é gratuito na hospedagem](https://www.eduardokraus.com/hospedagem-moodle).
 
-![Imagem 1](https://github.com/eduardokraus/moodle-local-kopere_dashboard/blob/master/prints/usersonline/Captura_01.png?raw=true)
+![Imagem 1](https://github.com/eduardokraus/moodle-local-kopere_dashboard/blob/master/pix/prints/usersonline/Captura_01.png?raw=true)
 
 ## Configurando o servidor de [Node.JS](https://nodejs.org/)
  
