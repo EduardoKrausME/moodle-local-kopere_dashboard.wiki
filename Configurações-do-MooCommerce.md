@@ -16,7 +16,7 @@ Cliquem em **Gerar uma Chave de API** e será criado uma chave a você.
 
 ![Imagem 4](https://github.com/EduardoKrausME/moodle-local-kopere_dashboard/blob/master/pix/prints/moocommerce/Captura_04.png)
 
-## Configurações do MooCommerce
+## Configurando o MooCommerce
 
 Após vá ao _MooCommerce_, clique em Configurações no topo ![Setting](https://raw.githubusercontent.com/EduardoKrausME/moodle-local-kopere_dashboard/master/pix/prints/setting-icon.png) e coloque os dados do WooCommerce neste formulário:
 
