@@ -1,4 +1,4 @@
-Primeiro, n seu WordPress, no _WooCommerce_ >> _Configurações_ vá na aba _API_ e na sub-aba _Configurações_
+Primeiro, no seu WordPress, vá em _WooCommerce_ >> _Configurações_ depois na aba _API_ e na sub-aba _Configurações_
 
 ![Imagem 1](https://github.com/EduardoKrausME/moodle-local-kopere_dashboard/blob/master/pix/prints/moocommerce/Captura_01.png)
 
