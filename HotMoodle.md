@@ -1,6 +1,6 @@
 ## Configuração inicial
 
-No topo da página, localize o Icone de configuração ![Setting Icon](https://github.com/eduardokraus/moodle-local-kopere_dashboard/blob/master/prints/setting-icon.png?raw=true) e abrirá o popup de configuração.!
+No topo da página, localize o Icone de configuração ![Setting Icon](https://github.com/EduardoKrausME/moodle-local-kopere_dashboard/blob/master/pix/prints/setting-icon.png?raw=true) e abrirá o popup de configuração.!
 
 ![Popup de Configuração](https://github.com/eduardokraus/moodle-local-kopere_dashboard/blob/master/pix/prints/hotmoodle/Captura_01.png?raw=true)
 
