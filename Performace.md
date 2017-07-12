@@ -4,4 +4,6 @@ Esta parte é uma melhoria do plug-in [report_benchmark](https://moodle.org/plug
 
 ![BenchMark teste](https://github.com/EduardoKrausME/moodle-local-kopere_dashboard/blob/master/pix/prints/benchmark/Captura_01.png)
 
-Fuja de hospedagem com Benchmark superior a 500 pontos. Quanto maior a pontuação pior a hospedagem.
+Fuja de hospedagem com Benchmark superior a 5 segundos. Quanto maior o tempo, maior o tempo para seus alunos estudarem.
+
+Moodles mais rápidos, criam alunos mais felizes: https://php.eduardokraus.com/faster-sites-create-happy-users
