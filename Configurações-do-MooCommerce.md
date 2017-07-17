@@ -8,7 +8,9 @@ Após, vá em _WooCommerce_ >> _Configurações_ vá na aba _API_ e na sub-aba _
 
 ![Imagem 2](https://github.com/EduardoKrausME/moodle-local-kopere_dashboard/blob/master/pix/prints/moocommerce/Captura_02.png)
 
-Clique em **Adicionar chave** e ao carregar o formulário, em _Descrição_ coloque **MooCommerce**, em _Usuário_ selecione um administrador, e em _Permissões_ selecione **Ler/Escrever**:
+Clique em **Adicionar chave** e ao carregar o formulário, em _Descrição_ coloque **MooCommerce**, em _Usuário_ selecione um administrador, e em _Permissões_ selecione **Ler**:
+
+> Como o MooCommerce só lerá seu Wordpress, não tem como ele alterar nada ou mudar layout ou funcionalidades.
 
 ![Imagem 3](https://github.com/EduardoKrausME/moodle-local-kopere_dashboard/blob/master/pix/prints/moocommerce/Captura_03.png)
 
