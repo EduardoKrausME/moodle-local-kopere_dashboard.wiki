@@ -1,3 +1,5 @@
+Todas estas tags são substituídas no assunto como na mensagem.
+
 ## {[moodle.???]}
 
 Neste é substituído pelos dados do site do site. Estes dados você preencheu em _Administração do Site_ >> _Configurações da página inicial_ >> _Editar configurações_
