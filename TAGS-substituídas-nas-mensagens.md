@@ -40,7 +40,7 @@ Sendo no lugar do `???` você pode colocar qualquer uma das colunas da tabela us
 ### Disponibilidade
 Todos os envios
 
-{[admin.???]}
+## {[admin.???]}
 
 Substitui pelos dados do administrador principal do Moodle. Normalmente este é o mesmo que será substituído no _{[from.???]}_
 
