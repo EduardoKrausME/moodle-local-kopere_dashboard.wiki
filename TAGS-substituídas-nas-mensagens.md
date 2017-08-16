@@ -82,14 +82,6 @@ Substitui pelos dados do vento que foi recebido. Sendo no lugar do `???` você p
 ### Disponibilidade
 Todos os envios
 
-## {[module.???]}
-### Disponibilidade
-Somente nos eventos de módulos
-
-## {[category.???]}
-### Disponibilidade
-Somente nos eventos da `core_course_category`
-
 ## {[usertarget.???]}
 
 Este dado só esta disponível quando um evento acontece em relação a um aluno. Por exemplo matrícula de um aluno em um curso. O `???` será substituído pelos dados do aluno que sofreu a ação. Sendo as principais:
