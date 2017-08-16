@@ -1,5 +1,13 @@
 Todas estas tags são substituídas no assunto como na mensagem.
 
+> 1. [{[moodle.???]}](#moodle)
+> 1. [{[course.???]}](#course)
+> 1. [{[from.???]}](#from)
+> 1. [{[admin.???]}](#admin)
+> 1. [{[to.???]}](#to)
+> 1. [{[event.???]}](#event)
+> 1. [{[usertarget.???]}](#usertarget)
+
 ## {[moodle.???]}
 
 Neste é substituído pelos dados do site do site. Estes dados você preencheu em _Administração do Site_ >> _Configurações da página inicial_ >> _Editar configurações_
