@@ -6,7 +6,7 @@ No topo da página, localize o Icone de configuração ![Setting Icon](https://g
 
 ### URL de Callback:
 
-A URL de Callback é a URL que você deve adicionar na página [app-vlc.hotmart.com/tools/notifications](https://app-vlc.hotmart.com/tools/notifications). Copie a URL no Moodle e cole no Hotmart.
+A URL de Callback é a URL que você deve adicionar na página [app-vlc.hotmart.com/tools/webhook](https://app-vlc.hotmart.com/tools/webhook). Copie a URL no Moodle e cole no Hotmart.
 
 ![Hotmart](https://github.com/eduardokraus/moodle-local-kopere_dashboard/blob/master/pix/prints/hotmoodle/Captura_02.png)
 
