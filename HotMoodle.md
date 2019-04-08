@@ -12,7 +12,7 @@ A URL de Callback é a URL que você deve criar uma nova integração em [app-vl
 
 Clique em + e após isso coloque conforme a imagem:
 
-![Hotmart](https://github.com/eduardokraus/moodle-local-kopere_dashboard/blob/master/pix/prints/hotmoodle/Captura_03-1.png)
+![Hotmart](https://github.com/eduardokraus/moodle-local-kopere_dashboard/blob/master/pix/prints/hotmoodle/Captura_03-2.png)
 
 ### Token do Hotmart:
 
