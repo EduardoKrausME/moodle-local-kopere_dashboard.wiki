@@ -77,7 +77,6 @@ Sendo no lugar do `???` você pode colocar qualquer uma das colunas da tabela us
 * **{[to.phone1]}** - Substitui pelo telefone principal do aluno;
 * **{[to.phone2]}** - Substitui pelo telefone celular do aluno;
 * **{[to.fullname]}** - extra - Substitui pelo nome completo já formatado do aluno;
-* **{[to.password]}** - extra - Substitui pela senha do aluno se este tiver sido criado. Não há como enviar senha para aluno que já esteja criado, então este campo só esta disponível em eventos de cadastro.
 
 ### Disponibilidade
 Todos os envios
@@ -100,7 +99,6 @@ Este dado só esta disponível quando um evento acontece em relação a um aluno
 * **{[usertarget.phone1]}** - Substitui pelo telefone principal do aluno;
 * **{[usertarget.phone2]}** - Substitui pelo telefone celular do aluno;
 * **{[usertarget.fullname]}** - extra - Substitui pelo nome completo já formatado do aluno;
-* **{[usertarget.password]}** - extra - Substitui pela senha do aluno se este tiver sido criado. Não há como enviar senha para aluno que já esteja criado, então este campo só esta disponível em eventos de cadastro.
 
 ### Disponibilidade
 Somente nos eventos que possuem `event->objecttable == 'course'`
