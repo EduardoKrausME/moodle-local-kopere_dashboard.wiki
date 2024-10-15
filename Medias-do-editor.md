@@ -5,4 +5,8 @@
 [sample.webm](https://github.com/user-attachments/assets/6893853e-fc76-497d-83d2-d87c7395be57)
 ![sample](https://github.com/user-attachments/assets/98f7e6c3-d352-4d07-ae5d-857fad97ff2d)
 
+Slider
 
+![1](https://github.com/user-attachments/assets/d5b0db9f-afb1-4900-a5bc-0882c5ce3492)
+![2](https://github.com/user-attachments/assets/2880443c-4958-4dc4-9a66-9e0113a66549)
+![3](https://github.com/user-attachments/assets/ab3d0cf9-f0d7-41c4-abc1-c6031d15fbff)
